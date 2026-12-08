@@ -5,9 +5,9 @@ javascript:( function() {
     const SHOW_REVIEW_ROW_KEY = BOX_ID + '_showReviewRow';
     const KEYDOWN_BOUND_KEY = BOX_ID + '_keydownBound';
     const KEYDOWN_HANDLER_KEY = BOX_ID + '_keydownHandler';
-    const EXCLUDED_PEOPLE = ["Trinh Nguyen", "BeSmartee AI Agent", "Aaron Joseph", "Ngoc Nguyen", "Oanh Phan", "Nhung Tran", "An La", "Darryl Namayan", "Sarah Tan", "Tamine De Luna", "Noel Leon", ""];
+    const EXCLUDED_PEOPLE = ["Trinh Nguyen", "BeSmartee AI Agent", "Aaron Joseph", "Ngoc Nguyen", "Oanh Phan", "Nhung Tran", "An La", "Darryl Namayan", "Sarah Tan", "Tamine De Luna", "Noel Leon", "Anthony Diep", "Dat Nguyen", ""];
     const STATUS_ORDER = ["Blocked", "Backlog", "Ready For Development", "In Development", "Code Review", "Ready For Testing", "In Testing", "Product Sign-off", "Cancelled", "Done"];
-    const DEV_ORDER = ["Nghia Vu", "Anthony Diep", "Thong Trinh", "Cuong Le", "Huy Tran", "Alexandre Santiago", "Huy Chau", "Nghi Ho"];
+    const DEV_ORDER = ["Nghia Vu", "Thong Trinh", "Cuong Le", "Huy Tran", "Alexandre Santiago", "Huy Chau", "Nghi Ho"];
     let workStats = {};
     let allStatuses = new Set();
 
